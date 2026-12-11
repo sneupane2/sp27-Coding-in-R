@@ -9,24 +9,24 @@ canvas:
   yellowdig_url: 'https://gastate.view.usg.edu/d2l/le/3527355/discussions/List'
 
 lab-due-dates:
-  lab-01: 'Jun 14'
-  lab-02: 'Jun 21'
-  lab-03: 'Jun 28'
-  lab-04: 'Jul 5'
-  lab-05: 'Jul 12'
-  lab-06: 'Optional'
+  lab-01: 'Jan 13'
+  lab-02: 'Jan 20'
+  lab-03: 'Jan 27'
+  lab-04: 'Feb 3'
+  lab-05: 'Feb 10'
+  lab-06: 'Feb 17'
 
 discussion-dates:
-  topic-00: 'Jun 8'
-  topic-01: 'Jun 14'
-  topic-02: 'Jun 21'
-  topic-03: 'Jun 28'
-  topic-04: 'Jul 5'
-  topic-05: 'Jul 12'
-  topic-06: 'Optional'
+  topic-00: 'Jan 13'
+  topic-01: 'Jan 13'
+  topic-02: 'Jan 20'
+  topic-03: 'Jan 27'
+  topic-04: 'Feb 3'
+  topic-05: 'Feb 10'
+  topic-06: 'Feb 24'
 
 final-project:
-  due-date: 'Jul 28'
+  due-date: 'Mar 3'
 
 ---
 
