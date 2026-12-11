@@ -5,28 +5,28 @@ title: Schedule
 base: 'https://github.com/sneupane2/sp27-Coding-in-R/'
 
 canvas:
-  assignment_url: 'TBD'
-  yellowdig_url: 'TBD'
+  assignment_url: 'https://gastate.view.usg.edu/d2l/lms/dropbox/admin/folders_manage.d2l?ou=3635619'
+  yellowdig_url: 'https://gastate.view.usg.edu/d2l/le/3527355/discussions/List'
 
 lab-due-dates:
-  lab-01: 'Jan 19'
-  lab-02: 'Jan 26'
-  lab-03: 'Feb 2'
-  lab-04: 'Feb 9'
-  lab-05: 'Feb 16'
-  lab-06: 'Feb 23'
+  lab-01: 'Jun 14'
+  lab-02: 'Jun 21'
+  lab-03: 'Jun 28'
+  lab-04: 'Jul 5'
+  lab-05: 'Jul 12'
+  lab-06: 'Optional'
 
 discussion-dates:
-  topic-00: 'Jan 19'
-  topic-01: 'Jan 19'
-  topic-02: 'Jan 26'
-  topic-03: 'Feb 2'
-  topic-04: 'Feb 9'
-  topic-05: 'Feb 16'
-  topic-06: 'Feb 23'
+  topic-00: 'Jun 8'
+  topic-01: 'Jun 14'
+  topic-02: 'Jun 21'
+  topic-03: 'Jun 28'
+  topic-04: 'Jul 5'
+  topic-05: 'Jul 12'
+  topic-06: 'Optional'
 
 final-project:
-  due-date: 'Mar 2'
+  due-date: 'Jul 28'
 
 ---
 
@@ -418,7 +418,7 @@ We will be using the discussion board on **iCollege** for this course. Introduce
 #########################################
 -->
 
-** Week 1 - Introduction to R and RStudio
+** Week 1 - Functions and Vectors
 
 *** { @unit = "", @title = "Unit Overview", @reading, @foldout  }
 
@@ -780,7 +780,7 @@ If you see “Not authorized,” log into iCollege first, then access the submis
 -->
 
 
-** Week 2 - Data Structures and Types
+** Week 2 - Operators and Descriptives
 
 *** { @unit = "", @title = "Reflection", @reading, @foldout }
 
@@ -997,7 +997,7 @@ If you see “Not authorized,” please log into iCollege first, then navigate t
 #########################################
 -->
 
-** Week 3 - Data Wrangling with dplyr
+** Week 3 - Visualization
 
 *** { @unit = "", @title = "Reflection", @reading, @foldout  }
 
@@ -1103,7 +1103,7 @@ The following checklist will help you stay organized in your third week.
 
 - [ ] Complete Assigned Readings: [The plot() Function](http://ds4ps.org/dp4ss-textbook/p-061-plot-basics.html) & [Building Custom Graphics](http://ds4ps.org/dp4ss-textbook/p-062-customized-graphics.html)
 - [ ] Post & Exchange on Discussion Topic, 20 Points Max (See Below)
-- [ ] Complete & Submit Problem Set 1 (See Below)
+- [ ] Complete & Submit [Lab 03](../units/03-data-viz-static/lab-03-v2-instructions.RMD) (See Below)
 - [ ] (Recommended) Read [Intro. to Data Viz](http://ds4ps.org/dp4ss-textbook/p-060-intro-to-data-viz.html)
 
 <br>
@@ -1128,14 +1128,14 @@ You will find sites like the [R Graphs Gallery](https://www.r-graph-gallery.com/
 <br>
 <br>
 
-*** { @unit = "{{page.lab-due-dates.lab-03}}", @title = "Problem Set 1", @assignment, @foldout  }
+*** { @unit = "{{page.lab-due-dates.lab-03}}", @title = "Lab 03", @assignment, @foldout  }
 
 <br>
 <br>
 
-## Problem Set 1 - Data Wrangling with dplyr
+## Lab-03 - Graphics
 
-This problem set focuses on data wrangling with dplyr. Use the materials below as a starting point.
+This lab is designed to introduce you to core visualization functions by replicating an elaborate graphic.
 
 We recommend you **skim** the chapters on graphing functions and custom graphics in R.
 
@@ -1183,7 +1183,7 @@ If you see “Not authorized,” please log into iCollege first, then navigate t
 #########################################
 -->
 
-** Week 4 - Data Visualization with ggplot2
+** Week 4 - Dynamic Visualization
 
 *** { @unit = "", @title = "Unit Overview", @reading, @foldout }
 
@@ -1306,7 +1306,7 @@ The following checklist will help you stay organized in your fourth week.
 
 - [ ] Complete Assigned Readings: [Notes on R Shiny]({{page.base}}lectures/shiny-widgets.pdf), [Dynamic Graph Example](https://shiny.rstudio.com/gallery/kmeans-example.html), [Widgets Gallery](https://shiny.rstudio.com/gallery/widget-gallery.html)
 - [ ] Post & Exchange on Discussion Topic, 20 Points Max (See Below)
-- [ ] Complete & Submit [Lab 3](../units/04-data-viz-dynamic/lab-04a-instructions.html) (See Below)
+- [ ] Complete & Submit [Lab 04](../units/04-data-viz-dynamic/lab-04a-instructions.html) (See Below)
 - [ ] (Recommended) Videos
 - [ ] (Recommended) Familiarize Yourself with the [Final Dashboard Project](../units/07-dashboards/lab-07-instructions.html)
 
@@ -1334,12 +1334,12 @@ This use of [clowns](https://peltiertech.com/bad-bar-chart-practices-or-send-in-
 <br>
 <br>
 
-*** { @unit = "{{page.lab-due-dates.lab-04}}", @title = "Lab 3", @assignment, @foldout  }
+*** { @unit = "{{page.lab-due-dates.lab-04}}", @title = "Lab 04", @assignment, @foldout  }
 
 <br>
 <br>
 
-## Lab 3 - Data Visualization with ggplot2
+## Lab-04 - Dynamic Graphics
 
 This lab is designed to introduce you to R Shiny by making last week's graphic interactive and dynamic.
 
@@ -1380,7 +1380,7 @@ If you see “Not authorized,” please log into iCollege first, then navigate t
 #########################################
 -->
 
-** Week 5 - Exploratory Data Analysis
+** Week 5 - Data Wrangling
 
 *** { @unit = "", @title = "Unit Overview", @reading, @foldout }
 
@@ -1490,7 +1490,7 @@ The following checklist will help you stay organized in your fifth week.
 
 - [ ] Complete Assigned Readings: [Data Verbs in dplyr](http://ds4ps.org/dp4ss-textbook/p-070-data-verbs.html), [Data Recipes Using Pipes](http://ds4ps.org/dp4ss-textbook/p-072-data-recipes.html), [Efficient Use of Groups](http://ds4ps.org/dp4ss-textbook/p-073-group-structure.html)
 - [ ] Post & Exchange on Discussion Topic, 20 Points Max (See Below)
-- [ ] Complete & Submit [Lab 4](../units/05-data-wrangling/lab-05-instructions.rmd) (See Below)
+- [ ] Complete & Submit [Lab 05](../units/05-data-wrangling/lab-05-instructions.rmd) (See Below)
 - [ ] (Recommended) Videos
 
 <br>
@@ -1529,14 +1529,14 @@ You can find APIs through a Google search, or browse datasets on the [DS4PS Open
 <br>
 <br>
 
-*** { @unit = "{{page.lab-due-dates.lab-05}}", @title = "Lab 4", @assignment, @foldout  }
+*** { @unit = "{{page.lab-due-dates.lab-05}}", @title = "Lab 05", @assignment, @foldout  }
 
 <br>
 <br>
 
-## Lab 4 - Exploratory Data Analysis
+## Lab-05 - Data Wrangling
 
-This lab offers practice with exploratory data analysis and **dplyr** data wrangling functions.
+This lab offers practice analyzing traffic accident patterns using **dplyr** data wrangling functions.
 
 **Note:** *These data and techniques will be used for your final project in building an interactive dashboard.*
 
@@ -1573,7 +1573,7 @@ If you see “Not authorized,” please log into iCollege first, then navigate t
 #########################################
 -->
 
-** Week 6 - Programming Basics: Functions and Loops
+** Week 6 - Data IO and Joins
 
 *** { @unit = "", @title = "Unit Overview", @reading, @foldout }
 
@@ -1637,7 +1637,7 @@ The following checklist will help you stay organized in your sixth week.
 
 - [ ] Complete Assigned Readings: [Merging Data](http://ds4ps.org/dp4ss-textbook/p-076-merging-data.html)
 - [ ] Post & Exchange on Discussion Topic, 20 Points Max (See Below)
-- [ ] Complete & Submit Problem Set 2 (See Below)
+- [ ] Complete & Submit [Lab 06](../units/06-data-joins/lab-06-instructions.rmd) (See Below)
 - [ ] (Recommended) Begin [Final Dashboard Project](../units/07-dashboards/lab-07-instructions.html)
 
 <br>
@@ -1702,14 +1702,14 @@ As you explore these examples, consider how open-source frameworks might influen
 <br>
 <br>
 
-*** { @unit = "{{page.lab-due-dates.lab-06}}", @title = "Problem Set 2", @assignment, @foldout  }
+*** { @unit = "{{page.lab-due-dates.lab-06}}", @title = "Lab 06", @assignment, @foldout  }
 
 <br>
 <br>
 
-## Problem Set 2 - Programming Basics: Functions and Loops
+## Lab-06 - Data Joins (Optional)
 
-This problem set focuses on programming basics in R, including functions and loops.
+This lab is designed to introduce you to primary data join functions in R.
 
 <a class="uk-button uk-button-default" onclick="window.open('../units/06-data-joins/lab-06-instructions.html')">LAB-06 Instructions</a>
 
@@ -1744,7 +1744,7 @@ If you see “Not authorized,” please log into iCollege first, then navigate t
 #########################################
 -->
 
-** Week 7 - Statistical Modeling in R
+** FINAL PROJECTS
 
 *** { @unit = "", @title = "Reflection", @reading, @foldout }
 
@@ -1762,19 +1762,18 @@ If you see “Not authorized,” please log into iCollege first, then navigate t
 
 The following checklist will help you stay organized for your final week.
 
-- [ ] Submit Your Final Project Proposal
-- [ ] (Recommended) Review [Final Dashboard Project](../units/07-dashboards/lab-07-instructions.html) materials
+- [ ] Finalize & Submit Your [Final Dashboard Project](../units/07-dashboards/lab-07-instructions.html)
 - [ ] (Recommended) Submit a Course Evaluation
 
 <br>
 
-*** { @unit = "{{page.final-project.due-date}}", @title = "Final Project Proposal", @assignment, @foldout  }
+*** { @unit = "{{page.final-project.due-date}}", @title = "Final Dashboard Project", @assignment, @foldout  }
 
 <br>
 
-## Final Project Proposal
+## Create a Data Dashboard in R
 
-Outline your planned final project for statistical modeling and analysis in R. Use the dashboard project materials as a reference for scope and expectations.
+Working with the crash data from Lab-05, you will extend the work you began in Lab-04 by building on a dynamic data dashboard that will be used to explore and reveal insights in Tempe crash data.
 
 <a class="uk-button uk-button-default" onclick="window.open('../units/07-dashboards/lab-07-instructions.html')">Final Project Instructions</a>
 

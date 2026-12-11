@@ -11,7 +11,7 @@ info:
  course_title: Coding in R for Policy Analytics 
  course_number: Econ 8730 / PMAP 8541 / CRJU 8900
  course_level: Graduate
- course_website: "TBD"
+ course_website: "https://gastate.view.usg.edu/d2l/home/2989895"
  course_start_end_dates: January 11, 2027 - April 26, 2027
  course_prerequisites:  
  class_meets_when:  Online Asynchronously
@@ -239,7 +239,7 @@ GSU expects the highest standards of academic integrity. Violations of academic 
 
 ## A. Schedule: Overview of Readings and Assignments
 
-This Spring 2027 course follows a seven-week unit schedule (January 19 – March 2). A schedule for each week of the term is outlined here; the course is divided into seven units with learning objectives for each unit.
+This course spans a seven-week schedule. A schedule for each week of the term is outlined here; the course is divided into seven units with learning objectives for each unit.
 
 Please note: the course instructor may from time to time adjust assigned readings or adjust the due dates for assignments. The basic course content approach and learning objectives will not change, but slight modifications are possible if circumstances warrant an adjustment.
 
