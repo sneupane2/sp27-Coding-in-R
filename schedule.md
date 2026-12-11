@@ -26,7 +26,7 @@ discussion-dates:
   topic-06: 'Feb 24'
 
 final-project:
-  due-date: 'Mar 3'
+  due-date: 'Feb 28'
 
 ---
 

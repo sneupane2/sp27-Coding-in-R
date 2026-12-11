@@ -12,7 +12,7 @@ info:
  course_number: Econ 8730 / PMAP 8541 / CRJU 8900
  course_level: Graduate
  course_website: "https://gastate.view.usg.edu/d2l/home/2989895"
- course_start_end_dates: January 13, 2027 - March 3, 2027
+ course_start_end_dates: January 13, 2027 - February 28, 2027
  course_prerequisites:  
  class_meets_when:  Online Asynchronously
  class_meets_where: Online Asynchronously
